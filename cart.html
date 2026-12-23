@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سبد خرید | پینک‌بری</title>
+<meta name="description" content="مشاهده و مدیریت سبد خرید">
+<link rel="canonical" href="cart.html" />
+<meta property="og:title" content="سبد خرید | پینک‌بری">
+<meta property="og:description" content="مشاهده و مدیریت سبد خرید">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="css/style.css?v=20260919">
+
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">پینک‌بری</a>
+      <nav class="main-nav" id="main-nav">
+        <a href="index.html" class="">خانه</a>
+        <a href="products.html" class="">محصولات</a>
+      <a href="about.html">درباره ما</a>
+      <a href="contact.html">ارتباط با ما</a>
+        <a href="account/index.html" class="" id="nav-account-link" style="display:none">حساب کاربری</a>
+      </nav>
+      <div class="header-actions">
+        <a href="products.html" class="icon-btn" aria-label="جستجوی محصولات"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></a>
+        <div class="notif-wrapper" style="position:relative">
+          <button class="icon-btn" id="notif-bell" aria-label="اعلان‌ها">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 01-3.4 0"/></svg>
+            <span class="badge" id="notif-badge" style="display:none">0</span>
+          </button>
+          <div class="notif-panel" id="notif-panel"></div>
+        </div>
+        <a href="login.html" class="icon-btn" id="nav-login-link" aria-label="ورود به حساب کاربری"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></a>
+        <a href="cart.html" class="icon-btn" aria-label="سبد خرید">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1.4"/><circle cx="18" cy="21" r="1.4"/><path d="M2.5 3h2l2.6 12.4a2 2 0 002 1.6h8.2a2 2 0 002-1.6L21 8H6"/></svg>
+          <span class="badge" id="cart-badge" style="display:none">0</span>
+        </a>
+        <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="باز کردن منو"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+
+  <main class="container">
+    <div class="section-head" style="margin-top:20px;"><h2>سبد خرید</h2></div>
+    <div id="cart-root" class="cart-layout"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>پینک‌بری</h4>
+        <p id="footer-text">فروشگاه آنلاین پینک‌بری، ارائه‌دهنده محصولات منتخب با تمرکز بر کیفیت و تجربه خرید لذت‌بخش.</p><div class="footer-socials" id="footer-socials"></div>
+      </div>
+      <div>
+        <h4>دسترسی سریع</h4>
+        <a href="index.html">صفحه اصلی</a>
+        <a href="products.html">محصولات</a>
+        <a href="cart.html">سبد خرید</a>
+      <a href="about.html">درباره ما</a><a href="contact.html">ارتباط با ما</a></div>
+      <div>
+        <h4>حساب کاربری</h4>
+        <a href="login.html">ورود</a>
+        <a href="register.html">ثبت‌نام</a>
+        <a href="account/tickets.html">پشتیبانی</a>
+      </div>
+      <div>
+        <h4>نماد اعتماد الکترونیکی</h4>
+        <!-- ==================================================
+             نماد اعتماد الکترونیکی (eNamad)
+             کد HTML رسمی که پس از دریافت مجوز از سایت enamad.ir
+             در اختیار شما قرار می‌گیرد را دقیقاً به‌جای باکس زیر
+             جایگزین کنید. تا آن زمان از نمایش نماد جعلی یا لینک
+             تایید ساختگی خودداری شده است.
+             ================================================== -->
+        <div class="trust-badge-slot"><a referrerpolicy='origin' target='_blank' href='https://trustseal.enamad.ir/?id=7855154&Code=OW61BCFZaWgtzlIp0C0IWXLCiGrI8OnB'>
+          <img referrerpolicy='origin' src='https://trustseal.enamad.ir/logo.aspx?id=7855154&Code=OW61BCFZaWgtzlIp0C0IWXLCiGrI8OnB' alt='' style='cursor:pointer' code='OW61BCFZaWgtzlIp0C0IWXLCiGrI8OnB'>
+        </a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">© تمامی حقوق برای پینک‌بری محفوظ است.</div>
+  </footer>
+
+<script src="js/api.js?v=20260917"></script>
+<script src="js/cart.js?v=20260917"></script>
+<script src="js/main.js?v=20260917"></script>
+<script src="js/render.js?v=20260917"></script>
+
+<script>
+let cartProducts = [];
+
+async function loadCart(){
+  const items = cartGet();
+  const root = document.getElementById('cart-root');
+  if (items.length === 0) {
+    root.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">
+      <p>سبد خرید شما خالی است.</p>
+      <a href="products.html" class="btn btn-primary mt-2">مشاهده محصولات</a>
+    </div>`;
+    return;
+  }
+  const ids = items.map(i => i.product_id).join(',');
+  const res = await api.get('products/by_ids.php?ids=' + ids);
+  if (!res.success) { root.innerHTML = '<p class="empty-state">خطا در بارگذاری سبد خرید.</p>'; return; }
+  cartProducts = res.data;
+  // Remove stale/out-of-stock quantities from the local cart view and cap
+  // quantities to the live stock returned by the server.
+  let changed = false;
+  const liveItems = items.map(item => {
+    const product = cartProducts.find(x => x.id === item.product_id);
+    if (!product) { changed = true; return null; }
+    const stock = Number(product.stock ?? (product.in_stock ? item.quantity : 0));
+    if (!product.in_stock || stock <= 0) { changed = true; return null; }
+    const qty = Math.min(Number(item.quantity) || 1, stock);
+    if (qty !== Number(item.quantity)) changed = true;
+    return { ...item, quantity: qty };
+  }).filter(Boolean);
+  if (changed) cartSave(liveItems);
+  renderCart(liveItems);
+}
+
+function renderCart(items){
+  const root = document.getElementById('cart-root');
+  let total = 0;
+  const rows = items.map(item => {
+    const p = cartProducts.find(x => x.id === item.product_id);
+    if (!p) return '';
+    if (!p.in_stock) return '';
+    const lineTotal = p.final_price * item.quantity;
+    total += lineTotal;
+    return `
+      <div class="cart-item">
+        <img src="${p.image || 'assets/images/placeholder-product.svg'}" alt="${escapeHtml(p.name)}" onerror="this.src='assets/images/placeholder-product.svg'">
+        <div class="meta">
+          <p style="font-weight:600;margin:0 0 8px;">${escapeHtml(p.name)}</p>
+          <div class="price-row" style="margin-bottom:10px;">
+            <span class="price-now">${formatPrice(p.final_price)}</span>
+          </div>
+          <div class="qty-control">
+            <button onclick="updateQty(${p.id}, ${item.quantity - 1})">−</button>
+            <span>${item.quantity}</span>
+            <button onclick="updateQty(${p.id}, ${item.quantity + 1})" ${item.quantity >= Number(p.stock || 0) ? 'disabled' : ''}>+</button>
+          </div>
+        </div>
+        <button class="btn btn-ghost btn-sm" onclick="removeItem(${p.id})" aria-label="حذف">حذف</button>
+      </div>`;
+  }).join('');
+
+  root.innerHTML = `
+    <div>${rows}</div>
+    <div class="cart-summary">
+      <div class="summary-row"><span>جمع سبد خرید</span><span>${formatPrice(total)}</span></div>
+      <div class="summary-row" style="font-size:.8rem;color:var(--ink-500)">هزینه ارسال جداگانه و در زمان تحویل توسط پیک محاسبه می‌شود.</div>
+      <div class="summary-row total"><span>مبلغ قابل پرداخت</span><span>${formatPrice(total)}</span></div>
+      <a href="checkout.html" class="btn btn-primary btn-block mt-2">ادامه فرآیند خرید</a>
+    </div>
+  `;
+}
+
+function updateQty(id, qty){
+  const p = cartProducts.find(x => x.id === id);
+  if (!p || !p.in_stock) return;
+  const max = Number(p.stock || 0);
+  if (qty > max) qty = max;
+  cartSetQuantity(id, qty);
+  loadCart();
+}
+function removeItem(id){ cartRemove(id); loadCart(); }
+
+loadCart();
+</script>
+
+</body>
+</html>

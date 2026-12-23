@@ -1,0 +1,57 @@
+# ==================================================
+# Pinkberry - تنظیمات Apache
+# ==================================================
+Options -Indexes
+DirectoryIndex index.html
+AddDefaultCharset UTF-8
+AddType text/css .css
+AddType application/javascript .js
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(css|js)$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+    Header set Pragma "no-cache"
+    Header set Expires "0"
+  </FilesMatch>
+</IfModule>
+
+# جلوگیری از نمایش فایل‌های حساس
+<FilesMatch "\.(env|sql|log|md|sqlite|sqlite3)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^backend/config/ - [F,L]
+  RewriteRule ^backend/database/ - [F,L]
+  RewriteRule ^backend/includes/ - [F,L]
+  RewriteRule ^backend/storage/ - [F,L]
+  RewriteRule ^sitemap\.xml$ sitemap.php [L]
+</IfModule>
+
+
+# PB performance: compress text assets and cache immutable static files.
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/json application/xml image/svg+xml
+</IfModule>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/avif "access plus 30 days"
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "\.(?:css|js|svg|png|jpe?g|webp|avif)$">
+    Header append Cache-Control "public, max-age=2592000, immutable"
+  </FilesMatch>
+</IfModule>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>محصولات | پینک‌بری</title>
+<meta name="description" content="مشاهده تمام محصولات فروشگاه پینک‌بری">
+<link rel="canonical" href="products.html" />
+<meta property="og:title" content="محصولات | پینک‌بری">
+<meta property="og:description" content="مشاهده تمام محصولات فروشگاه پینک‌بری">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="css/style.css?v=20260919">
+
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">پینک‌بری</a>
+      <nav class="main-nav" id="main-nav">
+        <a href="index.html" class="">خانه</a>
+        <a href="products.html" class="active">محصولات</a>
+      <a href="about.html">درباره ما</a>
+      <a href="contact.html">ارتباط با ما</a>
+        <a href="account/index.html" class="" id="nav-account-link" style="display:none">حساب کاربری</a>
+      </nav>
+      <div class="header-actions">
+        <a href="products.html" class="icon-btn" aria-label="جستجوی محصولات"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></a>
+        <div class="notif-wrapper" style="position:relative">
+          <button class="icon-btn" id="notif-bell" aria-label="اعلان‌ها">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 01-3.4 0"/></svg>
+            <span class="badge" id="notif-badge" style="display:none">0</span>
+          </button>
+          <div class="notif-panel" id="notif-panel"></div>
+        </div>
+        <a href="login.html" class="icon-btn" id="nav-login-link" aria-label="ورود به حساب کاربری"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></a>
+        <a href="cart.html" class="icon-btn" aria-label="سبد خرید">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1.4"/><circle cx="18" cy="21" r="1.4"/><path d="M2.5 3h2l2.6 12.4a2 2 0 002 1.6h8.2a2 2 0 002-1.6L21 8H6"/></svg>
+          <span class="badge" id="cart-badge" style="display:none">0</span>
+        </a>
+        <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="باز کردن منو"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+
+  <main class="container section">
+    <div class="section-head">
+      <h2>محصولات</h2>
+    </div>
+    <div class="product-toolbar">
+      <div class="home-search-wrap"><input type="search" id="search-input" placeholder="جستجوی نام، دسته‌بندی یا ویژگی محصول..." aria-label="جستجوی محصولات"><button id="product-search-submit" class="search-icon-btn" type="button" aria-label="جستجو"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></button></div>
+      <button class="filter-icon-btn" id="product-filter-toggle" type="button" aria-expanded="false" title="فیلترها"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span>فیلتر</span></button>
+    </div>
+    <div id="product-filters" class="filter-panel" hidden>
+      <label>دسته‌بندی<select id="category-select"><option value="">همه دسته‌بندی‌ها</option></select></label>
+      <label>حداقل قیمت<input id="min-price" type="number" min="0" inputmode="numeric"></label>
+      <label>حداکثر قیمت<input id="max-price" type="number" min="0" inputmode="numeric"></label>
+      <button class="btn btn-primary btn-sm" id="apply-filters" type="button">اعمال فیلتر</button>
+      <button class="btn btn-outline btn-sm" id="clear-filters" type="button">پاک کردن</button>
+    </div>
+    <div id="products-grid" class="product-grid">
+      <div class="dots-loader"><span></span><span></span><span></span></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>پینک‌بری</h4>
+        <p id="footer-text">فروشگاه آنلاین پینک‌بری، ارائه‌دهنده محصولات منتخب با تمرکز بر کیفیت و تجربه خرید لذت‌بخش.</p><div class="footer-socials" id="footer-socials"></div>
+      </div>
+      <div>
+        <h4>دسترسی سریع</h4>
+        <a href="index.html">صفحه اصلی</a>
+        <a href="products.html">محصولات</a>
+        <a href="cart.html">سبد خرید</a>
+      <a href="about.html">درباره ما</a><a href="contact.html">ارتباط با ما</a></div>
+      <div>
+        <h4>حساب کاربری</h4>
+        <a href="login.html">ورود</a>
+        <a href="register.html">ثبت‌نام</a>
+        <a href="account/tickets.html">پشتیبانی</a>
+      </div>
+      <div>
+        <h4>نماد اعتماد الکترونیکی</h4>
+        <!-- ==================================================
+             نماد اعتماد الکترونیکی (eNamad)
+             کد HTML رسمی که پس از دریافت مجوز از سایت enamad.ir
+             در اختیار شما قرار می‌گیرد را دقیقاً به‌جای باکس زیر
+             جایگزین کنید. تا آن زمان از نمایش نماد جعلی یا لینک
+             تایید ساختگی خودداری شده است.
+             ================================================== -->
+        <div class="trust-badge-slot"><a referrerpolicy='origin' target='_blank' href='https://trustseal.enamad.ir/?id=7855154&Code=OW61BCFZaWgtzlIp0C0IWXLCiGrI8OnB'>
+          <img referrerpolicy='origin' src='https://trustseal.enamad.ir/logo.aspx?id=7855154&Code=OW61BCFZaWgtzlIp0C0IWXLCiGrI8OnB' alt='' style='cursor:pointer' code='OW61BCFZaWgtzlIp0C0IWXLCiGrI8OnB'>
+        </a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">© تمامی حقوق برای پینک‌بری محفوظ است.</div>
+  </footer>
+
+<script src="js/api.js?v=20260917"></script>
+<script src="js/cart.js?v=20260917"></script>
+<script src="js/admin-access.js?v=20260919"></script>
+<script src="js/main.js?v=20260918"></script>
+<script src="js/render.js?v=20260917"></script>
+
+<script>
+async function loadCategories(){
+  const select=document.getElementById('category-select');
+  const res=await api.get('products/categories.php');
+  if(!res.success)return;
+  select.innerHTML='<option value="">همه دسته‌بندی‌ها</option>'+res.data.map(c=>`<option value="${escapeHtml(c.slug)}">${escapeHtml(c.name)}</option>`).join('');
+  const urlCat=new URLSearchParams(location.search).get('category'); if(urlCat) select.value=urlCat;
+}
+async function loadProducts(){
+  const grid=document.getElementById('products-grid');
+  grid.innerHTML='<div class="dots-loader"><span></span><span></span><span></span></div>';
+  const q=document.getElementById('search-input').value.trim(),cat=document.getElementById('category-select').value;
+  const min=document.getElementById('min-price').value,max=document.getElementById('max-price').value;
+  const params=new URLSearchParams();if(q)params.set('q',q);if(cat)params.set('category',cat);if(min)params.set('min_price',min);if(max)params.set('max_price',max);
+  const res=await api.get('products/list.php?'+params.toString());
+  let data=res.success?(res.data||[]):[];
+  if(!data.length){grid.innerHTML='<p style="grid-column:1/-1;text-align:center;color:var(--ink-500);padding:50px 0;">محصولی مطابق فیلترهای انتخابی پیدا نشد.</p>';return;}
+  grid.innerHTML=data.map(renderProductCard).join('');
+}
+function escapeHtml(value){const d=document.createElement('div');d.textContent=value??'';return d.innerHTML;}
+function debounce(fn,ms){let t;return()=>{clearTimeout(t);t=setTimeout(fn,ms);};}
+document.getElementById('search-input').addEventListener('input',debounce(loadProducts,350));
+document.getElementById('category-select').addEventListener('change',loadProducts);
+document.getElementById('apply-filters').addEventListener('click',loadProducts);
+document.getElementById('clear-filters').addEventListener('click',()=>{document.getElementById('search-input').value='';document.getElementById('category-select').value='';document.getElementById('min-price').value='';document.getElementById('max-price').value='';loadProducts();});
+document.getElementById('product-filter-toggle').addEventListener('click',()=>{const p=document.getElementById('product-filters'),b=document.getElementById('product-filter-toggle');p.hidden=!p.hidden;b.setAttribute('aria-expanded',String(!p.hidden));});
+loadCategories().finally(loadProducts);
+</script>
+
+</body>
+</html>

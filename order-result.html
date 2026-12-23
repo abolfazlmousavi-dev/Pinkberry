@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نتیجه پرداخت | پینک‌بری</title>
+<meta name="description" content="نتیجه پرداخت سفارش">
+<link rel="canonical" href="order-result.html" />
+<meta property="og:title" content="نتیجه پرداخت | پینک‌بری">
+<meta property="og:description" content="نتیجه پرداخت سفارش">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="css/style.css?v=20260919">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">پینک‌بری</a>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="index.html" class="">خانه</a>
+        <a href="products.html" class="">محصولات</a>
+      <a href="about.html">درباره ما</a>
+      <a href="contact.html">ارتباط با ما</a>
+        <a href="account/index.html" class="" id="nav-account-link" style="display:none">حساب کاربری</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="products.html" class="icon-btn" aria-label="جستجوی محصولات">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="11" cy="11" r="7"/>
+            <path d="M21 21l-4.3-4.3"/>
+          </svg>
+        </a>
+
+        <div class="notif-wrapper" style="position:relative">
+          <button class="icon-btn" id="notif-bell" aria-label="اعلان‌ها">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9"/>
+              <path d="M13.7 21a2 2 0 01-3.4 0"/>
+            </svg>
+            <span class="badge" id="notif-badge" style="display:none">0</span>
+          </button>
+          <div class="notif-panel" id="notif-panel"></div>
+        </div>
+
+        <a href="login.html" class="icon-btn" id="nav-login-link" aria-label="ورود به حساب کاربری">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>
+          </svg>
+        </a>
+
+        <a href="cart.html" class="icon-btn" aria-label="سبد خرید">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1.4"/>
+            <circle cx="18" cy="21" r="1.4"/>
+            <path d="M2.5 3h2l2.6 12.4a2 2 0 002 1.6h8.2a2 2 0 002-1.6L21 8H6"/>
+          </svg>
+          <span class="badge" id="cart-badge" style="display:none">0</span>
+        </a>
+
+        <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="باز کردن منو">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="result-root" class="empty-state"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>پینک‌بری</h4>
+        <p id="footer-text">
+          فروشگاه آنلاین پینک‌بری، ارائه‌دهنده محصولات منتخب با تمرکز بر کیفیت و تجربه خرید لذت‌بخش.
+        </p><div class="footer-socials" id="footer-socials"></div>
+      </div>
+
+      <div>
+        <h4>دسترسی سریع</h4>
+        <a href="index.html">صفحه اصلی</a>
+        <a href="products.html">محصولات</a>
+        <a href="cart.html">سبد خرید</a>
+      <a href="about.html">درباره ما</a><a href="contact.html">ارتباط با ما</a></div>
+
+      <div>
+        <h4>حساب کاربری</h4>
+        <a href="login.html">ورود</a>
+        <a href="register.html">ثبت‌نام</a>
+        <a href="account/tickets.html">پشتیبانی</a>
+      </div>
+
+      <div>
+        <h4>نماد اعتماد الکترونیکی</h4>
+        <!-- ==================================================
+             نماد اعتماد الکترونیکی (eNamad)
+             کد HTML رسمی که پس از دریافت مجوز از سایت enamad.ir
+             در اختیار شما قرار می‌گیرد را دقیقاً به‌جای باکس زیر
+             جایگزین کنید. تا آن زمان از نمایش نماد جعلی یا لینک
+             تایید ساختگی خودداری شده است.
+             ================================================== -->
+        <div class="trust-badge-slot"><a referrerpolicy='origin' target='_blank' href='https://trustseal.enamad.ir/?id=7855154&Code=OW61BCFZaWgtzlIp0C0IWXLCiGrI8OnB'>
+          <img referrerpolicy='origin' src='https://trustseal.enamad.ir/logo.aspx?id=7855154&Code=OW61BCFZaWgtzlIp0C0IWXLCiGrI8OnB' alt='' style='cursor:pointer' code='OW61BCFZaWgtzlIp0C0IWXLCiGrI8OnB'>
+        </a></div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © تمامی حقوق برای پینک‌بری محفوظ است.
+    </div>
+  </footer>
+
+<script src="js/api.js?v=20260917"></script>
+<script src="js/cart.js?v=20260917"></script>
+<script src="js/main.js?v=20260917"></script>
+
+<style>.payment-result{text-align:center;padding:60px 20px}.payment-result h2{margin:18px 0 8px}.payment-result.success h2{color:var(--success)}.payment-result.failed h2{color:var(--danger)}.payment-result.pending h2{color:var(--ink-600)}.payment-result p{color:var(--ink-600);max-width:560px;margin:0 auto}.payment-icon{width:110px;height:110px;margin:auto}.payment-icon svg{width:100%;height:100%;overflow:visible}.payment-icon circle{fill:none;stroke-width:4;stroke-dasharray:176;stroke-dashoffset:176;animation:drawCircle .8s ease forwards}.payment-icon path{fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:70;stroke-dashoffset:70;animation:drawMark .55s .65s ease forwards}.success-icon{color:var(--success)}.failed-icon{color:var(--danger)}.pending-icon{color:var(--ink-600)}@keyframes drawCircle{to{stroke-dashoffset:0}}@keyframes drawMark{to{stroke-dashoffset:0}}.payment-result .btn{margin-left:6px;margin-right:6px}</style>
+<script>
+(function () {
+  var params = new URLSearchParams(window.location.search);
+  var resultStatus = params.get('status');
+  var rawOrderId = parseInt(params.get('order_id') || '', 10);
+  var resultOrderId = rawOrderId > 0 ? String(rawOrderId) : '';
+  var root = document.getElementById('result-root');
+
+  if (resultStatus === 'success') {
+    cartClear();
+    root.innerHTML = '<div class="payment-result success"><div class="payment-icon success-icon"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="28"/><path d="M18 33l9 9 19-20"/></svg></div><h2>پرداخت با موفقیت انجام شد</h2><p>' +
+      (resultOrderId ? 'سفارش شماره ' + escapeHtml(resultOrderId) + ' با موفقیت ثبت و پرداخت شد.' : 'سفارش شما با موفقیت ثبت و پرداخت شد.') +
+      '</p><a href="account/order.html?id=' + encodeURIComponent(resultOrderId) + '" class="btn btn-primary mt-2">مشاهده سفارش</a><a href="index.html" class="btn btn-outline mt-2">بازگشت به سایت</a></div>';
+  } else if (resultStatus === 'pending') {
+    root.innerHTML = '<div class="payment-result pending"><div class="payment-icon pending-icon"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="28"/><path d="M32 18v15l10 6"/></svg></div><h2>پرداخت در حال بررسی است</h2><p>' +
+      (resultOrderId ? 'نتیجه پرداخت سفارش شماره ' + escapeHtml(resultOrderId) + ' هنوز قطعی نشده است. ' : 'نتیجه پرداخت شما هنوز قطعی نشده است. ') +
+      'لطفاً چند دقیقه بعد وضعیت سفارش را در حساب کاربری بررسی کنید. اگر مبلغ از حساب شما کسر شده و سفارش پرداخت‌شده نمایش داده نشد، از بخش پشتیبانی با ما در ارتباط باشید و شماره سفارش را اعلام کنید.</p>' +
+      (resultOrderId ? '<a href="account/order.html?id=' + encodeURIComponent(resultOrderId) + '" class="btn btn-primary mt-2">مشاهده سفارش</a>' : '<a href="account/orders.html" class="btn btn-primary mt-2">سفارش‌های من</a>') +
+      '<a href="account/tickets.html" class="btn btn-outline mt-2">پشتیبانی</a></div>';
+  } else {
+    root.innerHTML = '<div class="payment-result failed"><div class="payment-icon failed-icon"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="28"/><path d="M21 21l22 22M43 21L21 43"/></svg></div><h2>پرداخت ناموفق بود</h2><p>پرداخت سفارش تکمیل نشد. سبد خرید شما حفظ شده است تا در صورت تمایل دوباره تلاش کنید.</p><a href="cart.html" class="btn btn-primary mt-2">بازگشت به سبد خرید</a><a href="index.html" class="btn btn-outline mt-2">بازگشت به سایت</a></div>';
+  }
+})();
+</script>
+
+</body>
+</html>
